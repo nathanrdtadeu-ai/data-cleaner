@@ -1,0 +1,13 @@
+customer_name,email,phone,order_date,product,price,city
+Ana Souza,ana.souza@example.com,31987654321,2026-03-05,Notebook,1299.90,Belo Horizonte
+Carlos Lima,carlos.lima@example.com,31987654322,2026-03-06,Mouse,89.9,Contagem
+Beatriz Rocha,beatriz.rocha@example.com,31912345678,2026-02-12,Teclado,199.00,São Paulo
+Diego Alves,,11998761234,2026-02-15,Monitor,,Rio De Janeiro
+Fernanda Costa,fernanda.costa@example.com,31912345678,2026-01-28,Cadeira,749.5,Contagem
+Gabriel Nunes,gabriel.nunes@example.com,,2026-01-30,Notebook,1299.90,Belo Horizonte
+Helena Prado,helena.prado@example.com,31987650000,,Mouse,89.90,Betim
+Igor Santos,igor.santos@example.com,31987651111,2026-03-03,Teclado,199.0,São Paulo
+Juliana Reis,juliana.reis@example.com,21987652222,2026-03-01,Monitor,899.00,Rio De Janeiro
+Karen Dias,karen.dias@example.com,31987650000,2026-02-15,Cadeira,749.50,Contagem
+Lucas Melo,lucas.melo@example.com,31912349999,2026-02-20,Notebook,,Belo Horizonte
+Mariana Lopes,mariana.lopes@example.com,31987653333,2026-03-08,Mouse,89.90,Betim
